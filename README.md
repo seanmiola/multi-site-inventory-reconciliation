@@ -15,3 +15,4 @@ When multiple distribution hubs submit inventory counts using inconsistent locat
 ## Tools Used
 * **T-SQL / Azure SQL Database** (Common Table Expressions, `ROW_NUMBER()` window functions, conditional normalization)
 * **Excel Power Query (M Language)** (Automated text cleaning, conditional column mapping, deduplication)
+<img width="1334" height="229" alt="image" src="https://github.com/user-attachments/assets/0a572e34-c447-47c5-894f-d6bb9e63fd5a" />
